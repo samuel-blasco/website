@@ -1,0 +1,24 @@
+{
+  "id": "timeline-crest",
+  "slug": "crest",
+  "title": "Research Assistant — CREST",
+  "shortDescription": "Information extraction for computational social science.",
+  "description": "Worked on multilingual quotation extraction and author extraction pipelines for large-scale political news corpora.",
+  "tags": [
+    "research",
+    "information-extraction",
+    "nlp"
+  ],
+  "related": [
+    "author-extraction",
+    "knowledge-graphs"
+  ],
+  "featured": true,
+  "details": {
+    "type": "timeline",
+    "start": "2026-06",
+    "end": "2026-06",
+    "category": "research",
+    "location": "Palaiseau, France"
+  }
+}

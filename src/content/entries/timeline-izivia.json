@@ -1,0 +1,22 @@
+{
+  "id": "timeline-izivia",
+  "slug": "izivia",
+  "title": "Data Analyst Intern — IZIVIA",
+  "shortDescription": "SQL and dashboard development.",
+  "description": "Developed SQL queries and interactive dashboards while contributing to report migration within an agile Scrum environment.",
+  "tags": [
+    "sql",
+    "data-analysis"
+  ],
+  "related": [
+    "sql"
+  ],
+  "featured": true,
+  "details": {
+    "type": "timeline",
+    "start": "2025-07",
+    "end": "2025-07",
+    "category": "experience",
+    "location": "Courbevoie, France"
+  }
+}

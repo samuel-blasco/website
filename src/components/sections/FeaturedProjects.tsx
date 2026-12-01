@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { getRelated, getObjectUrl } from "@/lib/content";
 import { Project } from "@/types/project";
 
 import { layout, radius, spacing, typography } from "@/styles/design";
@@ -14,8 +16,8 @@ interface Props {
 export default function FeaturedProjects({
   projects,
 }: Props) {
-  const featured = projects[0];
-  const others = projects.slice(1);
+  const featured = projects.find(project => project.id === "pelops") ?? projects[0];
+  const others = projects.filter(project => project !== featured);
 
   if (!featured) return null;
 
@@ -94,9 +96,10 @@ export default function FeaturedProjects({
                 padding: spacing.card,
               }}
             >
-              <span className="text-sm uppercase tracking-[0.35em] text-neutral-400">
-                Project Preview
-              </span>
+              <div className="featured-network"><p className="lab-kicker">In the Atlas</p>
+                <Link className="network-title" href={"/atlas?focus=" + featured.id}>{featured.title}</Link>
+                <ul>{getRelated(featured).map(item => <li key={item.id}><Link href={getObjectUrl(item)}>{item.title}</Link></li>)}</ul>
+              </div>
             </div>
           </div>
         </div>

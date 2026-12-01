@@ -29,7 +29,7 @@ export default function Home() {
 
       <main
         style={{
-          background: "#FCFCFA",
+          background: "transparent",
         }}
       >
         <Hero />

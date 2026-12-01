@@ -1,0 +1,22 @@
+{
+  "id": "timeline-hacktion",
+  "slug": "hacktion",
+  "title": "Hacktion",
+  "shortDescription": "Brain–Computer Interface hackathon.",
+  "description": "Developed the graphical interface of BrainRun, a game controlled through EEG signals during a Brain–Computer Interface hackathon.",
+  "tags": [
+    "bci",
+    "python"
+  ],
+  "related": [
+    "hacktion"
+  ],
+  "featured": true,
+  "details": {
+    "type": "timeline",
+    "start": "2026-02",
+    "end": "2026-02",
+    "category": "project",
+    "location": "Paris, France"
+  }
+}

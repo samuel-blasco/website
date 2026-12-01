@@ -1,114 +1,114 @@
-import Container from "@/components/layout/Container";
+import Link from "next/link";
+import Image from "next/image";
+import type { getKnowledgeObjects } from "@/lib/content";
+import KnowledgeRelated from "./KnowledgeRelated";
 
-import { spacing, typography } from "@/styles/design";
+type Entry = ReturnType<typeof getKnowledgeObjects>[number];
 
-import { KnowledgeObject } from "@/types/knowledge-object";
-
-interface Props {
-  object: KnowledgeObject;
+function metadata(entry: Entry) {
+  switch (entry.type) {
+    case "timeline":
+      return [
+        entry.category,
+        [entry.start, entry.end].filter(Boolean).join(" – "),
+        entry.location,
+      ];
+    case "research":
+      return [
+        entry.laboratory,
+        entry.startDate,
+        entry.endDate,
+        ...entry.methods,
+        ...entry.datasets,
+      ];
+    case "project":
+      return [
+        entry.status,
+        entry.startDate,
+        entry.endDate,
+        ...entry.technologies,
+      ];
+    case "article":
+      return [entry.date, entry.readingTime];
+    case "skill":
+      return [entry.category, entry.level];
+    default:
+      return [];
+  }
 }
 
-export default function KnowledgePage({
-  object,
-}: Props) {
+export default function KnowledgePage({ object }: { object: Entry }) {
   return (
-    <main
-      style={{
-        paddingTop: spacing.section,
-        paddingBottom: spacing.section,
-      }}
-    >
-      <Container>
-        {/* Hero */}
-        <header
-          style={{
-            maxWidth: typography.articleWidth,
-            marginBottom: spacing.section,
-          }}
-        >
-          <p
-            style={{
-              color: "#0F7EA8",
-              fontSize: "0.8rem",
-              fontWeight: 600,
-              letterSpacing: ".35em",
-              textTransform: "uppercase",
-              marginBottom: spacing.md,
-            }}
-          >
-            {object.type}
-          </p>
-
-          <h1
-            style={{
-              fontSize: "4.75rem",
-              lineHeight: 0.95,
-              fontWeight: 700,
-              letterSpacing: "-0.05em",
-              color: "#111827",
-            }}
-          >
-            {object.title}
-          </h1>
-
-          <p
-            style={{
-              marginTop: spacing.xl,
-              maxWidth: typography.heroWidth,
-              fontSize: typography.largeBody,
-              lineHeight: 1.8,
-              color: "#525252",
-            }}
-          >
-            {object.shortDescription}
-          </p>
-        </header>
-
-        {/* Tags */}
-        {object.tags.length > 0 && (
-          <div
-            style={{
-              display: "flex",
-              flexWrap: "wrap",
-              gap: spacing.sm,
-              marginBottom: spacing.section,
-            }}
-          >
-            {object.tags.map((tag) => (
-              <span
-                key={tag}
-                style={{
-                  padding: `${spacing.xs} ${spacing.sm}`,
-                  borderRadius: "999px",
-                  border: "1px solid #E5E7EB",
-                  fontSize: ".85rem",
-                  color: "#525252",
-                }}
-              >
-                {tag}
-              </span>
+    <main className="entry-shell">
+      <Link href="/" className="lab-home">
+        Samuel Blasco / Digital Laboratory
+      </Link>
+      <header>
+        <p className="lab-kicker">
+          {object.type === "timeline" ? "Timeline event" : object.type}
+        </p>
+        <h1>{object.title}</h1>
+        <p className="entry-summary">{object.shortDescription}</p>
+        <p className="entry-meta">
+          {metadata(object).filter(Boolean).join(" · ")}
+        </p>
+      </header>
+      <div className="entry-layout">
+        <article>
+          {object.description
+            .trim()
+            .split(/\n\s*\n/)
+            .filter(Boolean)
+            .map((text, i) => (
+              <p key={i}>{text}</p>
             ))}
-          </div>
-        )}
-
-        {/* Body */}
-        <section
-          style={{
-            maxWidth: typography.articleWidth,
-          }}
-        >
-          <p
-            style={{
-              fontSize: typography.body,
-              lineHeight: 1.9,
-              color: "#404040",
-              whiteSpace: "pre-line",
-            }}
-          >
-            {object.description}
-          </p>
-        </section>
-      </Container>
+          {object.modules.map((block, i) => {
+            switch (block.type) {
+              case "text":
+                return (
+                  <section key={i}>
+                    {block.heading && <h2>{block.heading}</h2>}
+                    <p>{block.body}</p>
+                  </section>
+                );
+              case "quote":
+                return (
+                  <blockquote key={i}>
+                    {block.body}
+                    {block.attribution && <cite>{block.attribution}</cite>}
+                  </blockquote>
+                );
+              case "image":
+                return (
+                  <figure key={i}>
+                    <Image
+                      unoptimized
+                      src={block.src}
+                      width={1000}
+                      height={650}
+                      alt={block.alt}
+                    />
+                    {block.caption && <figcaption>{block.caption}</figcaption>}
+                  </figure>
+                );
+              case "link":
+                return (
+                  <p key={i}>
+                    <a className="entry-link" href={block.url}>
+                      {block.label}
+                    </a>
+                  </p>
+                );
+            }
+          })}
+          <ul className="entry-tags">
+            {object.tags.map((tag) => (
+              <li key={tag}>{tag}</li>
+            ))}
+          </ul>
+        </article>
+        <KnowledgeRelated object={object} />
+      </div>
     </main>
   );
 }

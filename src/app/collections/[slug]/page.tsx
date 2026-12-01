@@ -15,7 +15,7 @@ export default async function CollectionPage({
 }: Props) {
   const { slug } = await params;
 
-  const object = getKnowledgeObject(slug);
+  const object = getKnowledgeObject(slug, "collection");
 
   if (!object || object.type !== "collection") {
     notFound();

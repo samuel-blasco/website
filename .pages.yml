@@ -1,0 +1,93 @@
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: entries
+    label: Fiches du laboratoire
+    type: collection
+    path: src/content/entries
+    format: json
+    filename: "{fields.id}.json"
+    view:
+      fields: [title, slug, featured]
+      primary: title
+    fields:
+      - {name: title, label: Titre, type: string, required: true}
+      - {name: id, label: Identifiant permanent, type: string, required: true, description: "Unique dans tout le site, par exemple atelier-tricot. Le garder stable pour préserver les relations.", pattern: '^[a-z0-9]+(-[a-z0-9]+)*$'}
+      - {name: slug, label: Adresse courte, type: string, required: true, description: "Dernière partie de l’adresse de la page, par exemple atelier-tricot.", pattern: '^[a-z0-9]+(-[a-z0-9]+)*$'}
+      - {name: shortDescription, label: Résumé pour les cartes et l’Atlas, type: text, required: true}
+      - {name: description, label: Introduction, type: text}
+      - name: details
+        label: Type de fiche
+        type: block
+        required: true
+        blockKey: type
+        blocks:
+          - name: timeline
+            label: Événement
+            fields:
+              - {name: start, label: Début (AAAA ou AAAA-MM ou AAAA-MM-JJ), type: string, required: true, pattern: '^\d{4}(-(0[1-9]|1[0-2])(-\d{2})?)?$'}
+              - {name: end, label: Fin, type: string, pattern: '^\d{4}(-(0[1-9]|1[0-2])(-\d{2})?)?$'}
+              - {name: location, label: Lieu, type: string}
+              - {name: category, label: Catégorie, type: select, required: true, options: {values: [education, research, experience, project, award, volunteering]}}
+          - name: project
+            label: Projet
+            fields:
+              - {name: technologies, type: string, list: true}
+              - {name: status, label: Statut, type: select, options: {values: [planned, ongoing, completed]}}
+              - {name: startDate, label: Début, type: string}
+              - {name: endDate, label: Fin, type: string}
+          - name: research
+            label: Recherche
+            fields:
+              - {name: laboratory, label: Laboratoire, type: string}
+              - {name: methods, label: Méthodes, type: string, list: true}
+              - {name: datasets, label: Jeux de données, type: string, list: true}
+              - {name: startDate, label: Début, type: string}
+              - {name: endDate, label: Fin, type: string}
+          - name: article
+            label: Journal
+            fields:
+              - {name: date, type: date, required: true, options: {format: yyyy-MM-dd}}
+              - {name: readingTime, label: Durée de lecture, type: string}
+              - {name: published, label: Statut publié (métadonnée), type: boolean}
+          - name: skill
+            label: Compétence
+            fields:
+              - {name: level, label: Niveau, type: select, options: {values: [beginner, intermediate, advanced, expert]}}
+              - {name: category, label: Catégorie, type: select, options: {values: [language, framework, library, tool, database, machine-learning]}}
+          - {name: collection, label: Collection, fields: []}
+      - name: modules
+        label: Modules de la page
+        type: block
+        list: true
+        blockKey: type
+        blocks:
+          - name: text
+            label: Section de texte
+            fields:
+              - {name: heading, label: Intertitre, type: string}
+              - {name: body, label: Texte, type: text, required: true}
+          - name: image
+            label: Illustration
+            fields:
+              - {name: src, label: Image, type: image, required: true}
+              - {name: alt, label: Description de l’image, type: string, required: true}
+              - {name: caption, label: Légende, type: string}
+          - name: quote
+            label: Citation
+            fields:
+              - {name: body, label: Citation, type: text, required: true}
+              - {name: attribution, label: Source, type: string}
+          - name: link
+            label: Lien externe
+            fields:
+              - {name: label, label: Texte du lien, type: string, required: true}
+              - {name: url, label: Adresse, type: string, required: true, pattern: '^https?://'}
+      - {name: tags, label: Mots-clés, type: string, list: true}
+      - name: related
+        label: Relier à des fiches
+        type: reference
+        options: {collection: entries, multiple: true, value: "{fields.id}", label: "{fields.title}", search: "title,id"}
+      - {name: featured, label: Mettre en avant sur l’accueil, type: boolean}

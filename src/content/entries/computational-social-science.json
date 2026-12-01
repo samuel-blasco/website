@@ -1,0 +1,20 @@
+{
+  "id": "computational-social-science",
+  "slug": "computational-social-science",
+  "title": "Computational Social Science",
+  "shortDescription": "Using computational methods to better understand social and political phenomena.",
+  "description": "\nComputational Social Science combines traditional social science questions with modern computational methods. It is the field in which most of my academic work currently takes place.\n\nMy research focuses on applying Natural Language Processing, data analysis and information extraction techniques to political communication and large-scale textual datasets. Rather than studying algorithms for their own sake, I am interested in how they can help answer meaningful questions about society.\n\nThis interdisciplinary perspective strongly influences both my research projects and the software I develop.\n  ",
+  "tags": [
+    "Computational Social Science",
+    "Political Science",
+    "Data Science"
+  ],
+  "related": [
+    "author-extraction",
+    "python"
+  ],
+  "featured": true,
+  "details": {
+    "type": "collection"
+  }
+}

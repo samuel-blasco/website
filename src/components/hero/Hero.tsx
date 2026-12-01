@@ -99,8 +99,8 @@ export default function Hero() {
             gap: spacing.md,
           }}
         >
-          <Button href="/projects">
-            Explore Projects
+          <Button href="/atlas">
+            Explore the Atlas
           </Button>
 
           <Button

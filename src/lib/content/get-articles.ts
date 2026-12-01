@@ -1,10 +1,10 @@
 import { Article } from "@/types/article";
-import { articles } from "@/content/journal";
+import { getKnowledgeObjects } from "./get-knowledge-objects";
 
 export function getArticles(): Article[] {
-  return articles;
+  return getKnowledgeObjects().filter(object => object.type === "article");
 }
 
 export function getFeaturedArticles(): Article[] {
-  return articles.filter((article) => article.featured);
+  return getArticles().filter((article) => article.featured);
 }

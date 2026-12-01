@@ -46,7 +46,7 @@ export default function ResearchHighlights({
           <div
             style={{
               display: "grid",
-              gridTemplateColumns: "1.3fr 0.7fr",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 18rem), 1fr))",
               alignItems: "center",
               gap: spacing.gapLarge,
               padding: spacing.cardLarge,
@@ -106,20 +106,8 @@ export default function ResearchHighlights({
                 alignItems: "center",
               }}
             >
-              <div
-                className="border border-neutral-200 bg-neutral-50"
-                style={{
-                  width: "14rem",
-                  height: "14rem",
-                  borderRadius: "50%",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                }}
-              >
-                <span className="text-xs font-medium uppercase tracking-[0.3em] text-neutral-400">
-                  Research
-                </span>
+              <div className="research-methods"><p className="lab-kicker">{featured.laboratory}</p>
+                <ul>{featured.methods.map(method => <li key={method}>{method}</li>)}</ul>
               </div>
             </div>
           </div>
