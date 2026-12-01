@@ -14,9 +14,6 @@ export default function KnowledgeRelated({
   const others = getRelated(object).map((o) => localized(o, lang));
   return (
     <aside className="entry-connections">
-      <Link className="lab-action" href={"/atlas?focus=" + object.id}>
-        {copy[lang].enter}
-      </Link>
       {others.length > 0 && (
         <>
           <h2>{copy[lang].connections}</h2>

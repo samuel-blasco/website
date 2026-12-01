@@ -35,7 +35,9 @@ export default function Navbar({
         <Link
           href={
             current
-              ? "/atlas?focus=" + encodeURIComponent(current.id)
+              ? "/atlas?focus=" +
+                encodeURIComponent(current.id) +
+                (params.get("view") === "2d" ? "&view=2d" : "")
               : "/atlas"
           }
         >
