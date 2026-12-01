@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import type { AtlasGraph } from "@/lib/graph/knowledge";
@@ -12,9 +13,10 @@ export default function Atlas({
   graph: AtlasGraph;
   initial?: string;
 }) {
-  const initialNode = graph.nodes.find((n) => n.id === initial);
-  const [selected, select] = useState(initialNode?.id ?? graph.nodes[0]?.id);
-  const [local, setLocal] = useState(Boolean(initialNode));
+  const focusParam = useSearchParams()?.get("focus");
+  const initialNode = graph.nodes.find((n) => n.id === (focusParam === undefined ? initial : focusParam));
+  const selected = initialNode?.id ?? graph.nodes[0]?.id;
+  const local = Boolean(initialNode);
   const [filter, setFilter] = useState("");
   const [active, setActive] = useState<string>();
   const [scale, setScale] = useState(1);
@@ -55,8 +57,12 @@ export default function Atlas({
     setOffset({ x: 0, y: 0 });
   }
   function focus(id: string) {
-    select(id);
-    setLocal(true);
+    if (new URLSearchParams(location.search).get("focus") !== id)
+      window.history.pushState(
+        null,
+        "",
+        "/atlas?focus=" + encodeURIComponent(id),
+      );
     setFilter("");
     setActive(undefined);
     resetView();
@@ -68,7 +74,7 @@ export default function Atlas({
           <p className="lab-kicker">Digital Laboratory</p>
           <h1>Atlas</h1>
         </div>
-        <Link href="/">Samuel Blasco</Link>
+        <p>Choose a node to explore its neighborhood.</p>
       </header>
       <div className="atlas-layout">
         <section className="atlas-map" aria-label="Knowledge graph">
@@ -76,7 +82,8 @@ export default function Atlas({
             <button
               aria-pressed={!local}
               onClick={() => {
-                setLocal(false);
+                if (location.search)
+                  window.history.pushState(null, "", "/atlas");
                 resetView();
               }}
             >
@@ -86,8 +93,7 @@ export default function Atlas({
               disabled={!current}
               aria-pressed={local}
               onClick={() => {
-                setLocal(true);
-                resetView();
+                if (selected) focus(selected);
               }}
             >
               Neighborhood
@@ -140,11 +146,13 @@ export default function Atlas({
                   end = da <= db ? b : a;
                 return (
                   <g key={e.id}>
-                    <line
-                      x1={a.x}
-                      y1={a.y}
-                      x2={b.x}
-                      y2={b.y}
+                    <motion.line
+                      initial={false}
+                      animate={{ x1: a.x, y1: a.y, x2: b.x, y2: b.y }}
+                      transition={{
+                        duration: reduced ? 0 : 0.45,
+                        ease: "easeInOut",
+                      }}
                       stroke="#b8cbd0"
                     />
                     {level < 2 && da !== db && !reduced && (
@@ -168,7 +176,13 @@ export default function Atlas({
                 );
               })}
               {nodes.map((n) => (
-                <g
+                <motion.g
+                  initial={false}
+                  animate={{ x: n.x, y: n.y }}
+                  transition={{
+                    duration: reduced ? 0 : 0.45,
+                    ease: "easeInOut",
+                  }}
                   key={n.id}
                   role="button"
                   tabIndex={0}
@@ -185,24 +199,32 @@ export default function Atlas({
                   onMouseEnter={() => setActive(n.id)}
                   onMouseLeave={() => setActive(undefined)}
                 >
+                  {n.id === selected && (
+                    <circle
+                      className="focus-orbit"
+                      cx={0}
+                      cy={0}
+                      r={n.radius + 22}
+                    />
+                  )}
                   <circle
-                    cx={n.x}
-                    cy={n.y}
+                    cx={0}
+                    cy={0}
                     r={n.radius + 10}
                     fill={selected === n.id ? "#0f7ea820" : "transparent"}
                   />
                   <circle
-                    cx={n.x}
-                    cy={n.y}
+                    cx={0}
+                    cy={0}
                     r={n.radius}
                     fill={selected === n.id ? "#10485b" : "#2684a1"}
                   />
                   {(local || n.id === selected || distances.has(n.id)) && (
-                    <text x={n.x} y={n.y + n.radius + 18} textAnchor="middle">
+                    <text x={0} y={n.radius + 18} textAnchor="middle">
                       {n.label}
                     </text>
                   )}
-                </g>
+                </motion.g>
               ))}
             </g>
           </svg>

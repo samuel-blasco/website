@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Image from "next/image";
 import type { getKnowledgeObjects } from "@/lib/content";
 import KnowledgeRelated from "./KnowledgeRelated";
@@ -40,9 +39,6 @@ function metadata(entry: Entry) {
 export default function KnowledgePage({ object }: { object: Entry }) {
   return (
     <main className="entry-shell">
-      <Link href="/" className="lab-home">
-        Samuel Blasco / Digital Laboratory
-      </Link>
       <header>
         <p className="lab-kicker">
           {object.type === "timeline" ? "Timeline event" : object.type}
@@ -52,6 +48,12 @@ export default function KnowledgePage({ object }: { object: Entry }) {
         <p className="entry-meta">
           {metadata(object).filter(Boolean).join(" · ")}
         </p>
+        {object.repository && (
+          <a className="entry-link repository-link" href={object.repository}>
+            View repository on GitHub ·{" "}
+            {new URL(object.repository).pathname.slice(1)}
+          </a>
+        )}
       </header>
       <div className="entry-layout">
         <article>

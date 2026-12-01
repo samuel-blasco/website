@@ -1,5 +1,6 @@
 {
   "id": "hacktion",
+  "repository": "https://github.com/SSSSRobin/Hacktion_game",
   "slug": "hacktion",
   "title": "Hacktion – BrainRun",
   "shortDescription": "Developing a brain-controlled video game during a Brain–Computer Interface hackathon.",
