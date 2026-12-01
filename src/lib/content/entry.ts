@@ -89,6 +89,9 @@ export const entrySchema = z
     title: text.min(1),
     shortDescription: text.min(1),
     description: text.default(""),
+    repository: text
+      .regex(/^https:\/\/github\.com\/[a-zA-Z0-9-]+\/[a-zA-Z0-9._-]+\/?$/)
+      .optional(),
     tags: list,
     related: list,
     featured: z.boolean().optional(),

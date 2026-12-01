@@ -1,3 +1,6 @@
+import { Suspense } from "react";
+import Navbar from "@/components/layout/Navbar";
+import { getKnowledgeObjects, getObjectUrl } from "@/lib/content";
 import type { Metadata } from "next";
 import "@fontsource-variable/inter";
 
@@ -17,16 +20,21 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className="h-full antialiased"
-    >
+    <html lang="en" className="h-full antialiased">
       <body className="relative min-h-screen bg-[#FCFCFA] text-[#111827] overflow-x-hidden">
         {/* Permanent Knowledge Graph */}
         <BackgroundGraph />
 
         {/* Entire application */}
         <div className="relative z-10">
+          <Suspense>
+            <Navbar
+              entries={getKnowledgeObjects().map((o) => ({
+                id: o.id,
+                href: getObjectUrl(o),
+              }))}
+            />
+          </Suspense>
           {children}
         </div>
       </body>
