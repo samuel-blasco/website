@@ -30,5 +30,33 @@
     "startDate": "2026-02",
     "endDate": "2026-02",
     "status": "completed"
+  },
+  "translations": {
+    "fr": {
+      "title": "Hacktion – BrainRun",
+      "shortDescription": "Un jeu vidéo piloté par l’activité cérébrale.",
+      "description": "Lors de ce hackathon, notre équipe de chercheurs et d’étudiants a conçu BrainRun, un jeu commandé par des signaux EEG. J’ai développé l’interface en Python avec Pygame et travaillé à sa communication en temps réel avec la chaîne de traitement du signal. J’y ai découvert l’acquisition EEG, la calibration, l’extraction de caractéristiques et l’apprentissage automatique, ainsi que les contraintes d’une expérimentation en équipe.",
+      "tags": [
+        "Interfaces cerveau-machine",
+        "Intelligence artificielle",
+        "Interaction humain-machine",
+        "Apprentissage automatique",
+        "Neurosciences",
+        "Hackathon"
+      ]
+    },
+    "zh-CN": {
+      "title": "Hacktion – BrainRun",
+      "shortDescription": "在脑机接口黑客松中开发由脑电信号控制的游戏。",
+      "description": "在这次黑客松中，由学生和研究人员组成的跨学科团队设计了 BrainRun，一款通过脑电信号控制的游戏。我用 Python 和 Pygame 编写图形界面，并参与实时连接脑电处理流程。这个项目让我接触到脑电采集、校准、特征提取、机器学习及实时交互，也体验了跨学科协作。",
+      "tags": [
+        "脑机接口",
+        "人工智能",
+        "人机交互",
+        "机器学习",
+        "神经科学",
+        "黑客松"
+      ]
+    }
   }
 }

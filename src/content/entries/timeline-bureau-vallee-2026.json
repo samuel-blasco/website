@@ -17,5 +17,23 @@
     "end": "2026-08",
     "category": "experience",
     "location": "Orgeval, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Conseiller de vente",
+      "shortDescription": "Deuxième été chez Bureau Vallée.",
+      "description": "Je suis revenu en magasin pour un deuxième été, tout en développant Pélops et OpenKnit.",
+      "tags": [
+        "Commerce"
+      ]
+    },
+    "zh-CN": {
+      "title": "门店服务助理",
+      "shortDescription": "第二次在 Bureau Vallée 暑期工作。",
+      "description": "我再次回到门店工作，同时继续开发 Pélops 和 OpenKnit。",
+      "tags": [
+        "零售"
+      ]
+    }
   }
 }

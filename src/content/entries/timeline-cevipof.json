@@ -20,5 +20,27 @@
     "end": "2025-06",
     "category": "research",
     "location": "Paris, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Stage de recherche au CEVIPOF",
+      "shortDescription": "Traitement du langage et confiance politique.",
+      "description": "J’ai appliqué le traitement du langage à des entretiens qualitatifs pour le Baromètre de la confiance politique et exploré les usages de l’IA en sciences sociales.",
+      "tags": [
+        "Recherche",
+        "Traitement du langage",
+        "Sciences sociales computationnelles"
+      ]
+    },
+    "zh-CN": {
+      "title": "CEVIPOF 研究实习",
+      "shortDescription": "用自然语言处理研究政治信任。",
+      "description": "我将自然语言处理用于法国政治信任晴雨表的定性访谈，并探索人工智能在计算社会科学中的应用。",
+      "tags": [
+        "研究",
+        "自然语言处理",
+        "计算社会科学"
+      ]
+    }
   }
 }

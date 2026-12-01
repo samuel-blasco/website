@@ -20,5 +20,27 @@
     "end": "2026-06",
     "category": "research",
     "location": "Palaiseau, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Assistant de recherche au CREST",
+      "shortDescription": "Extraction d’information pour les sciences sociales.",
+      "description": "J’ai travaillé sur des chaînes d’extraction de citations multilingues et de signatures dans de grands corpus de presse politique.",
+      "tags": [
+        "Recherche",
+        "Extraction d’information",
+        "Traitement du langage"
+      ]
+    },
+    "zh-CN": {
+      "title": "CREST 研究助理",
+      "shortDescription": "面向计算社会科学的信息抽取。",
+      "description": "我参与开发多语言引语和作者署名提取流程，用于大规模政治新闻语料。",
+      "tags": [
+        "研究",
+        "信息抽取",
+        "自然语言处理"
+      ]
+    }
   }
 }

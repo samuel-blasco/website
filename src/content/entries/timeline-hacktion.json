@@ -18,5 +18,25 @@
     "end": "2026-02",
     "category": "project",
     "location": "Paris, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Hacktion",
+      "shortDescription": "Hackathon autour des interfaces cerveau-machine.",
+      "description": "J’ai développé l’interface graphique de BrainRun, un jeu commandé par des signaux EEG.",
+      "tags": [
+        "Interfaces cerveau-machine",
+        "python"
+      ]
+    },
+    "zh-CN": {
+      "title": "Hacktion",
+      "shortDescription": "脑机接口黑客松。",
+      "description": "我为通过脑电信号控制的游戏 BrainRun 开发了图形界面。",
+      "tags": [
+        "脑机接口",
+        "python"
+      ]
+    }
   }
 }

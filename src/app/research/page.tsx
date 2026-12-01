@@ -1,14 +1,9 @@
-import KnowledgeGrid from "@/components/knowledge/KnowledgeGrid";
-
-import { getResearch } from "@/lib/content";
-
-export default function ResearchPage() {
+import Directory from "@/components/knowledge/Directory";
+import { language } from "@/lib/language/server";
+export default async function Page() {
   return (
-    <KnowledgeGrid
-      eyebrow="Research"
-      title="Research"
-      description="Research projects in computational social science, natural language processing and intelligent systems."
-      objects={getResearch()}
-    />
+    <main>
+      <Directory lang={await language()} only="research" />
+    </main>
   );
 }

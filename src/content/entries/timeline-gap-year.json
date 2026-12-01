@@ -18,5 +18,23 @@
     "start": "2024-01",
     "end": "2024-08",
     "category": "experience"
+  },
+  "translations": {
+    "fr": {
+      "title": "Année de césure",
+      "shortDescription": "Voyages, expériences professionnelles et réflexion sur mon orientation.",
+      "description": "Avant le CPES, j’ai consacré une année à voyager, travailler et préciser mes objectifs universitaires.",
+      "tags": [
+        "Voyages"
+      ]
+    },
+    "zh-CN": {
+      "title": "间隔年",
+      "shortDescription": "旅行、工作与学业规划。",
+      "description": "在进入 CPES 前，我用一年时间旅行、工作，并理清今后的学习方向。",
+      "tags": [
+        "旅行"
+      ]
+    }
   }
 }

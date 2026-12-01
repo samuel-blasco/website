@@ -15,5 +15,27 @@
   "featured": true,
   "details": {
     "type": "collection"
+  },
+  "translations": {
+    "fr": {
+      "title": "Fabrication numérique",
+      "shortDescription": "Concevoir des machines ouvertes qui relient logiciel et matière.",
+      "description": "La fabrication numérique permet de passer du logiciel à un objet physique. Je m’intéresse à la rencontre entre mécanique, électronique et informatique pour créer des machines accessibles. OpenKnit réunit conception assistée par ordinateur, systèmes embarqués, impression 3D et techniques textiles. Cette collection suit mes essais de prototypage et de fabrication ouverte.",
+      "tags": [
+        "Fabrication numérique",
+        "Matériel libre",
+        "Conception mécanique"
+      ]
+    },
+    "zh-CN": {
+      "title": "数字制造",
+      "shortDescription": "通过数字制造设计开放硬件。",
+      "description": "数字制造把软件中的想法变成实体。我关注机械、电子与软件如何协同，使机器更易获得。OpenKnit 将计算机辅助设计、嵌入式系统、增材制造和纺织工程结合起来。这个专题记录我在硬件设计、原型制作和开放制造方面的探索。",
+      "tags": [
+        "数字制造",
+        "开源硬件",
+        "机械设计"
+      ]
+    }
   }
 }

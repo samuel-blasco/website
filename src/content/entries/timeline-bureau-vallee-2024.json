@@ -15,5 +15,23 @@
     "end": "2024-08",
     "category": "experience",
     "location": "Orgeval, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Conseiller de vente",
+      "shortDescription": "Emploi d’été chez Bureau Vallée.",
+      "description": "Accueil des clients, tenue de caisse et travaux d’impression.",
+      "tags": [
+        "Commerce"
+      ]
+    },
+    "zh-CN": {
+      "title": "门店服务助理",
+      "shortDescription": "Bureau Vallée 暑期工作。",
+      "description": "负责接待顾客、收银和打印服务。",
+      "tags": [
+        "零售"
+      ]
+    }
   }
 }

@@ -17,5 +17,27 @@
   "featured": true,
   "details": {
     "type": "collection"
+  },
+  "translations": {
+    "fr": {
+      "title": "Graphes de connaissances",
+      "shortDescription": "Organiser le savoir par les relations entre concepts.",
+      "description": "Un graphe organise les connaissances à travers leurs relations. Ce principe guide mes projets et ce site : une recherche, un article et un projet peuvent s’éclairer mutuellement. Cette collection rassemble mes travaux sur la représentation des connaissances, la navigation dans les graphes et la gestion du savoir personnel.",
+      "tags": [
+        "Graphes de connaissances",
+        "Représentation des connaissances",
+        "Gestion des connaissances personnelles"
+      ]
+    },
+    "zh-CN": {
+      "title": "知识图谱",
+      "shortDescription": "通过实体之间的关系组织知识。",
+      "description": "图谱通过关系组织知识，这也是我设计个人项目和这个网站的基础。项目、研究和文章可以通过彼此的联系揭示新的线索。这个专题汇集了知识表示、图谱导航、个人知识管理和智能信息系统方面的工作。",
+      "tags": [
+        "知识图谱",
+        "知识表示",
+        "个人知识管理"
+      ]
+    }
   }
 }

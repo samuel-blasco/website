@@ -16,5 +16,27 @@
   "featured": true,
   "details": {
     "type": "collection"
+  },
+  "translations": {
+    "fr": {
+      "title": "Sciences sociales computationnelles",
+      "shortDescription": "Étudier les phénomènes sociaux et politiques à l’aide du calcul.",
+      "description": "Une grande partie de mon travail se situe à la rencontre des questions classiques des sciences sociales et des méthodes informatiques. J’utilise le traitement du langage, l’analyse de données et l’extraction d’information pour étudier la communication politique à partir de grands corpus. Les questions de société orientent à la fois mes recherches et les logiciels que je développe.",
+      "tags": [
+        "Sciences sociales computationnelles",
+        "Science politique",
+        "Science des données"
+      ]
+    },
+    "zh-CN": {
+      "title": "计算社会科学",
+      "shortDescription": "用计算方法理解社会和政治现象。",
+      "description": "我的学术工作大多处在社会科学问题与计算方法的交汇处。我通过自然语言处理、数据分析和信息抽取研究大规模文本中的政治传播。社会问题也影响着我的研究选题和软件设计。",
+      "tags": [
+        "计算社会科学",
+        "政治学",
+        "数据科学"
+      ]
+    }
   }
 }

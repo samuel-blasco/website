@@ -23,5 +23,31 @@
     "type": "skill",
     "level": "advanced",
     "category": "language"
+  },
+  "translations": {
+    "fr": {
+      "title": "Python",
+      "shortDescription": "Mon langage principal pour la recherche, les données et le développement.",
+      "description": "J’utilise Python pour la plupart de mes projets. Avec pandas, je manipule des tableaux de données ; avec les expressions régulières, je nettoie et analyse des corpus. J’ai automatisé des traitements portant sur des centaines de milliers de documents. J’ai aussi utilisé spaCy pour les entités nommées, scikit-learn pour des tâches d’apprentissage et l’API Python d’Ollama pour intégrer des modèles de langue locaux.",
+      "tags": [
+        "Programmation",
+        "Python",
+        "Analyse de données",
+        "Traitement automatique du langage",
+        "Apprentissage automatique"
+      ]
+    },
+    "zh-CN": {
+      "title": "Python",
+      "shortDescription": "我用于研究、数据分析和软件开发的主要语言。",
+      "description": "我的大部分项目都使用 Python。我用 pandas 处理结构化数据，用正则表达式清理文本并提取信息，也为数十万份文档构建过自动化分析流程。此外，我用过 spaCy 识别命名实体、用 scikit-learn 实现基础机器学习流程，并通过 Ollama 的 Python API 接入本地语言模型。",
+      "tags": [
+        "编程",
+        "Python",
+        "数据分析",
+        "自然语言处理",
+        "机器学习"
+      ]
+    }
   }
 }

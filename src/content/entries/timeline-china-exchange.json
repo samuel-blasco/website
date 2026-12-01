@@ -19,5 +19,27 @@
     "end": "2024-04",
     "category": "experience",
     "location": "Tai'an, China"
+  },
+  "translations": {
+    "fr": {
+      "title": "Échange culturel « Pont vers le chinois »",
+      "shortDescription": "Séjour universitaire et culturel en Chine.",
+      "description": "À la Shandong First Medical University, le programme Chinese Bridge m’a permis de découvrir la vie universitaire chinoise et de développer mes compétences interculturelles.",
+      "tags": [
+        "Chine",
+        "Culture",
+        "Échange"
+      ]
+    },
+    "zh-CN": {
+      "title": "“汉语桥”文化交流",
+      "shortDescription": "在中国参加学术与文化交流。",
+      "description": "通过山东第一医科大学的“汉语桥”项目，我了解了中国的大学生活，并提升了跨文化交流能力。",
+      "tags": [
+        "中国",
+        "文化",
+        "交流"
+      ]
+    }
   }
 }

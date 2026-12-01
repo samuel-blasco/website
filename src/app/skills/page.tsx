@@ -1,14 +1,9 @@
-import KnowledgeGrid from "@/components/knowledge/KnowledgeGrid";
-
-import { getSkills } from "@/lib/content";
-
-export default function SkillsPage() {
+import Directory from "@/components/knowledge/Directory";
+import { language } from "@/lib/language/server";
+export default async function Page() {
   return (
-    <KnowledgeGrid
-      eyebrow="Skills"
-      title="Skills"
-      description="Technologies, tools and methods used throughout research and engineering projects."
-      objects={getSkills()}
-    />
+    <main>
+      <Directory lang={await language()} only="skill" />
+    </main>
   );
 }

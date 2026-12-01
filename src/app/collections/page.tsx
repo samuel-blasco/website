@@ -1,14 +1,9 @@
-import KnowledgeGrid from "@/components/knowledge/KnowledgeGrid";
-
-import { getCollections } from "@/lib/content";
-
-export default function CollectionsPage() {
+import Directory from "@/components/knowledge/Directory";
+import { language } from "@/lib/language/server";
+export default async function Page() {
   return (
-    <KnowledgeGrid
-      eyebrow="Collections"
-      title="Knowledge Collections"
-      description="Groups of interconnected knowledge objects organized around major themes."
-      objects={getCollections()}
-    />
+    <main>
+      <Directory lang={await language()} only="collection" />
+    </main>
   );
 }

@@ -1,3 +1,7 @@
+import { term } from "@/lib/language/terms";
+import { language } from "@/lib/language/server";
+import { localized } from "@/lib/language/entries";
+import { copy } from "@/lib/language/copy";
 import Image from "next/image";
 import type { getKnowledgeObjects } from "@/lib/content";
 import KnowledgeRelated from "./KnowledgeRelated";
@@ -36,22 +40,29 @@ function metadata(entry: Entry) {
   }
 }
 
-export default function KnowledgePage({ object }: { object: Entry }) {
+export default async function KnowledgePage({
+  object: source,
+}: {
+  object: Entry;
+}) {
+  const lang = await language(),
+    object = localized(source, lang),
+    t = copy[lang];
   return (
     <main className="entry-shell">
       <header>
-        <p className="lab-kicker">
-          {object.type === "timeline" ? "Timeline event" : object.type}
-        </p>
+        <p className="lab-kicker">{t[object.type]}</p>
         <h1>{object.title}</h1>
         <p className="entry-summary">{object.shortDescription}</p>
         <p className="entry-meta">
-          {metadata(object).filter(Boolean).join(" · ")}
+          {metadata(object)
+            .filter((v): v is string => Boolean(v))
+            .map((v) => term(v, lang))
+            .join(" · ")}
         </p>
         {object.repository && (
           <a className="entry-link repository-link" href={object.repository}>
-            View repository on GitHub ·{" "}
-            {new URL(object.repository).pathname.slice(1)}
+            {t.repo} · {new URL(object.repository).pathname.slice(1)}
           </a>
         )}
       </header>
@@ -109,7 +120,7 @@ export default function KnowledgePage({ object }: { object: Entry }) {
             ))}
           </ul>
         </article>
-        <KnowledgeRelated object={object} />
+        <KnowledgeRelated lang={lang} object={object} />
       </div>
     </main>
   );

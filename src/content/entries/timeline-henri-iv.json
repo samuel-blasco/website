@@ -17,5 +17,23 @@
     "end": "2023-12",
     "category": "education",
     "location": "Paris, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Classe préparatoire ECG",
+      "shortDescription": "Trois mois en classe préparatoire au lycée Henri-IV.",
+      "description": "Après avoir intégré la prépa ECG, j’ai choisi une autre voie qui m’a ensuite mené au CPES.",
+      "tags": [
+        "Formation"
+      ]
+    },
+    "zh-CN": {
+      "title": "亨利四世中学 ECG 预科",
+      "shortDescription": "在选拔严格的预科项目学习三个月。",
+      "description": "进入亨利四世中学 ECG 预科后，我重新选择了学习方向，之后进入 CPES。",
+      "tags": [
+        "教育"
+      ]
+    }
   }
 }

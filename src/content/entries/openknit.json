@@ -28,5 +28,33 @@
     ],
     "startDate": "2026-07",
     "status": "ongoing"
+  },
+  "translations": {
+    "fr": {
+      "title": "OpenKnit",
+      "shortDescription": "Une machine à tricoter numérique ouverte et son environnement logiciel.",
+      "description": "OpenKnit explore une façon de rendre la production textile plus accessible avec une machine programmable, du matériel abordable et un logiciel intuitif. Je travaille sur l’ensemble de la chaîne, de la mécanique et l’électronique embarquée jusqu’aux motifs et à la commande de la machine. La réparabilité et la possibilité de modifier chaque partie orientent le projet. À terme, makers, chercheurs et designers pourraient en faire évoluer les outils en commun.",
+      "tags": [
+        "Fabrication numérique",
+        "Logiciel libre",
+        "Systèmes embarqués",
+        "Conception mécanique",
+        "Électronique",
+        "Ingénierie textile"
+      ]
+    },
+    "zh-CN": {
+      "title": "OpenKnit",
+      "shortDescription": "开放式数字针织机及其软件系统。",
+      "description": "OpenKnit 探索如何用可编程针织机、价格合理的硬件及易用的软件降低纺织生产的门槛。我关注从机械结构、嵌入式电子设备，到花样生成、机器控制和使用体验的整个流程。可维修性与可扩展性是核心原则。长远目标是让创客、研究人员和设计师能共同改进数字针织技术。",
+      "tags": [
+        "数字制造",
+        "开源软件",
+        "嵌入式系统",
+        "机械设计",
+        "电子技术",
+        "纺织工程"
+      ]
+    }
   }
 }
