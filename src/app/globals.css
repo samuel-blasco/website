@@ -652,3 +652,314 @@ figcaption {
     gap: 0.55rem 1rem;
   }
 }
+
+.space-nav {
+  height: 3.75rem;
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 0 clamp(1rem, 3vw, 3rem);
+  position: relative;
+  z-index: 5;
+}
+.on-space {
+  background: #091820;
+  color: #e4f1ef;
+}
+.on-paper {
+  border-bottom: 1px solid #d5dfdc;
+  background: #fcfcfa;
+}
+.space-nav nav {
+  display: flex;
+  gap: 1.2rem;
+  margin-left: auto;
+}
+.space-nav a,
+.space-nav select {
+  font-size: 0.92rem;
+  padding: 0.65rem 0.15rem;
+}
+.space-nav select {
+  max-width: 8rem;
+  background: transparent;
+  color: inherit;
+}
+.space-nav option {
+  background: white;
+  color: #142c34;
+}
+.space-brand {
+  font-weight: 600;
+}
+.space {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #e3f2f0;
+  background: radial-gradient(
+    ellipse at 68% 47%,
+    #193c44 0,
+    #102833 36%,
+    #091820 77%
+  );
+  height: calc(100svh - 3.75rem);
+  min-height: 23rem;
+}
+.universe {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  cursor: grab;
+}
+.universe [data-node] {
+  cursor: pointer;
+}
+.universe text {
+  font:
+    10px "Inter Variable",
+    sans-serif;
+  fill: #d7e9e9;
+  paint-order: stroke;
+  stroke: #0c202a;
+  stroke-width: 2.6px;
+  pointer-events: none;
+}
+.hero-space .universe {
+  width: 68%;
+  left: auto;
+  right: 0;
+  touch-action: pan-y;
+  cursor: pointer;
+}
+.arrival {
+  position: absolute;
+  top: 50%;
+  left: clamp(1.3rem, 7vw, 8rem);
+  transform: translateY(-50%);
+  pointer-events: none;
+  width: 43%;
+}
+.arrival h1 {
+  font:
+    normal clamp(3.3rem, 7.5vw, 8rem)/0.98 Georgia,
+    serif;
+  letter-spacing: -0.07em;
+}
+.arrival p {
+  font-size: clamp(1.05rem, 2vw, 1.55rem);
+  max-width: 26em;
+  margin-top: 1.3rem;
+  color: #c3d6d6;
+  line-height: 1.5;
+}
+.descend,
+.orbit-hint {
+  position: absolute;
+  bottom: 1.2rem;
+  left: clamp(1.3rem, 7vw, 8rem);
+  font-size: 0.87rem;
+}
+.descend {
+  padding: 0.75rem 0;
+}
+.orbit-hint {
+  color: #bfd1cf;
+  pointer-events: none;
+  left: 1.3rem;
+}
+.space-tools {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.space-tools button,
+.sheet-title,
+.sheet-body button {
+  min-height: 44px;
+}
+.space-tools button {
+  border: 1px solid #688588;
+  background: #0d252fdd;
+  border-radius: 1.3rem;
+  padding: 0.3rem 0.85rem;
+}
+.mode-pair {
+  display: flex;
+  gap: 0.2rem;
+}
+.space-tools button[aria-pressed="true"] {
+  background: #c9e8d9;
+  color: #102b31;
+}
+.atlas-space .universe {
+  width: calc(100% - min(20rem, 27%));
+}
+.space-sheet {
+  position: absolute;
+  right: 1.1rem;
+  top: 1rem;
+  width: min(19rem, 27%);
+  max-height: calc(100% - 2rem);
+  overflow: auto;
+  border: 1px solid #77989766;
+  border-radius: 1rem;
+  background: #112b33ed;
+  padding: 0.6rem 1rem;
+}
+.sheet-title {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  text-align: left;
+  font:
+    1.45rem Georgia,
+    serif;
+}
+.sheet-body {
+  padding: 0.8rem 0;
+  line-height: 1.45;
+}
+.sheet-body label,
+.sheet-body small {
+  display: block;
+  color: #cadcda;
+  font-size: 0.86rem;
+}
+.sheet-body input {
+  display: block;
+  border: 1px solid #6c898b;
+  border-radius: 0.45rem;
+  width: 100%;
+  padding: 0.55rem;
+  margin: 0.3rem 0 0.7rem;
+}
+.sheet-body li {
+  border-top: 1px solid #486368;
+}
+.sheet-body button {
+  text-align: left;
+  width: 100%;
+}
+.read-entry {
+  display: inline-block;
+  color: #c4efc6;
+  margin: 0.7rem 0 1rem;
+}
+.directory-title {
+  font:
+    clamp(2.6rem, 6vw, 5rem)/1.2 Georgia,
+    serif;
+}
+.directory-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 2rem 0;
+}
+.firing {
+  stroke: #d9ffdc;
+  stroke-dasharray: 0.13 1;
+  animation: fire 0.65s linear both;
+}
+@keyframes fire {
+  0% {
+    stroke-dashoffset: 0.15;
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  95% {
+    opacity: 0.9;
+  }
+  100% {
+    stroke-dashoffset: -1;
+    opacity: 0;
+  }
+}
+@media (max-width: 720px) {
+  .hero-space .universe {
+    width: 100%;
+    height: 66%;
+    top: 23%;
+  }
+  .arrival {
+    top: 7%;
+    transform: none;
+    width: 90%;
+  }
+  .arrival h1 {
+    font-size: clamp(2.6rem, 10vw, 4.6rem);
+  }
+  .arrival p {
+    font-size: 1.08rem;
+    max-width: 24rem;
+    margin-top: 0.7rem;
+  }
+  .atlas-space .universe {
+    width: 100%;
+    height: 68%;
+    top: 6%;
+  }
+  .space-sheet {
+    top: auto;
+    bottom: 0.6rem;
+    left: 0.7rem;
+    right: 0.7rem;
+    width: auto;
+    max-height: 29%;
+    padding: 0.25rem 0.8rem;
+  }
+  .space-tools {
+    top: 0.4rem;
+    left: 0.4rem;
+    gap: 0.22rem;
+  }
+  .space-tools button {
+    font-size: 0.79rem;
+    padding: 0.2rem 0.55rem;
+  }
+  .orbit-hint {
+    bottom: 30%;
+    font-size: 0.72rem;
+    left: 0.8rem;
+  }
+  .space-nav {
+    gap: 0.65rem;
+  }
+  .space-nav nav {
+    gap: 0.6rem;
+  }
+  .universe text {
+    font-size: 15px;
+  }
+  .sheet-title {
+    font-size: 1.12rem;
+  }
+  .space-nav select {
+    max-width: 6.4rem;
+  }
+}
+.hero-hit {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.hero-space .universe {
+  z-index: 1;
+}
+.arrival,
+.descend {
+  z-index: 2;
+}
+.hero-hit {
+  z-index: 0;
+}

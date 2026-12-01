@@ -18,5 +18,25 @@
     "end": "2023-07",
     "category": "education",
     "location": "Saint-Germain-en-Laye, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Baccalauréat, option internationale",
+      "shortDescription": "Mention très bien avec les félicitations du jury.",
+      "description": "J’ai suivi la section espagnole de l’option internationale du baccalauréat, avec un intérêt marqué pour les mathématiques, les langues et les sciences sociales.",
+      "tags": [
+        "Formation",
+        "Lycée"
+      ]
+    },
+    "zh-CN": {
+      "title": "法国高中毕业会考国际选项（OIB）",
+      "shortDescription": "以最高等级获评并得到评审团嘉奖。",
+      "description": "我完成了法国高中毕业会考国际选项的西班牙语课程，并对数学、语言和社会科学产生了浓厚兴趣。",
+      "tags": [
+        "教育",
+        "高中"
+      ]
+    }
   }
 }

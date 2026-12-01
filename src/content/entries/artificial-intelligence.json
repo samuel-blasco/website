@@ -18,5 +18,27 @@
   "featured": true,
   "details": {
     "type": "collection"
+  },
+  "translations": {
+    "fr": {
+      "title": "Intelligence artificielle",
+      "shortDescription": "Systèmes intelligents, modèles de langue et coopération humain-machine.",
+      "description": "Je cherche à comprendre comment un système peut raisonner, se souvenir et assister quelqu’un dans son travail. Pélops, Hacktion et mes recherches en traitement du langage me permettent d’aborder cette question par les modèles de langue, l’extraction d’information et les interfaces cerveau-machine. Je privilégie des systèmes transparents et modulaires qui augmentent les capacités humaines.",
+      "tags": [
+        "Intelligence artificielle",
+        "Apprentissage automatique",
+        "Grands modèles de langue"
+      ]
+    },
+    "zh-CN": {
+      "title": "人工智能",
+      "shortDescription": "智能系统、语言模型与人机协作。",
+      "description": "我关心的是智能系统如何推理、记忆并帮助人们工作。通过 Pélops、Hacktion 和自然语言处理研究，我从大语言模型、信息抽取、脑机接口及混合推理等角度探索这个问题。我希望系统透明、模块化，并能增强人的能力。",
+      "tags": [
+        "人工智能",
+        "机器学习",
+        "大语言模型"
+      ]
+    }
   }
 }

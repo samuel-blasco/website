@@ -82,8 +82,18 @@ const details = z.discriminatedUnion("type", [
   }),
 ]);
 
+const translation = z.object({
+  title: text.optional(),
+  shortDescription: text.optional(),
+  description: text.optional(),
+  modules: z.array(moduleSchema).optional(),
+  tags: z.array(text).optional(),
+});
 export const entrySchema = z
   .object({
+    translations: z
+      .object({ fr: translation.optional(), "zh-CN": translation.optional() })
+      .optional(),
     id: key,
     slug: key,
     title: text.min(1),

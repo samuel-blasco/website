@@ -1,14 +1,9 @@
-import KnowledgeGrid from "@/components/knowledge/KnowledgeGrid";
-
-import { getArticles } from "@/lib/content";
-
-export default function JournalPage() {
+import Directory from "@/components/knowledge/Directory";
+import { language } from "@/lib/language/server";
+export default async function Page() {
   return (
-    <KnowledgeGrid
-      eyebrow="Journal"
-      title="Journal"
-      description="Ideas, technical notes and research articles documenting the evolution of the laboratory."
-      objects={getArticles()}
-    />
+    <main>
+      <Directory lang={await language()} only="article" />
+    </main>
   );
 }

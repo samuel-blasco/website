@@ -29,5 +29,33 @@
     ],
     "startDate": "2026-07",
     "status": "ongoing"
+  },
+  "translations": {
+    "fr": {
+      "title": "Pélops",
+      "shortDescription": "Un assistant personnel modulaire qui relie raisonnement, mémoire et outils.",
+      "description": "Avec Pélops, j’explore ce que pourrait être un assistant personnel capable de suivre un projet sur la durée. L’architecture sépare les modèles de langue, la mémoire, le raisonnement et l’exécution des outils. Je peux ainsi remplacer un modèle ou tester une stratégie de rappel sans modifier l’ensemble. Le projet me sert aussi à étudier les agents, les graphes de connaissances et les modèles locaux pour organiser le travail intellectuel quotidien.",
+      "tags": [
+        "Intelligence artificielle",
+        "Grands modèles de langue",
+        "Systèmes d’agents",
+        "Graphes de connaissances",
+        "Systèmes de mémoire",
+        "Gestion des connaissances personnelles"
+      ]
+    },
+    "zh-CN": {
+      "title": "Pélops",
+      "shortDescription": "结合推理、记忆与工具的模块化个人助手。",
+      "description": "我通过 Pélops 探索一种能长期跟进项目的个人助手。它将语言模型、记忆、推理与工具执行分成独立模块，便于更换模型或测试检索策略。这个项目也是研究智能体架构、知识表示和本地语言模型的平台，目标是帮助组织知识并支持日常思考。",
+      "tags": [
+        "人工智能",
+        "大语言模型",
+        "智能体系统",
+        "知识图谱",
+        "记忆系统",
+        "个人知识管理"
+      ]
+    }
   }
 }

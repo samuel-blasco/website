@@ -1,8 +1,10 @@
+import { localized } from "@/lib/language/entries";
+import type { Language } from "@/lib/language/copy";
 import { getKnowledgeObjects, getObjectUrl } from "../content";
 import type { GraphEdge } from "./types";
 
-export function buildKnowledgeGraph() {
-  const objects = getKnowledgeObjects();
+export function buildKnowledgeGraph(lang: Language = "en") {
+  const objects = getKnowledgeObjects().map((o) => localized(o, lang));
   const ids = new Set(objects.map((object) => object.id));
   const edges = new Map<string, GraphEdge>();
   for (const object of objects) {

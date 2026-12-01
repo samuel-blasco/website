@@ -23,5 +23,27 @@
     "start": "2024-09",
     "category": "education",
     "location": "Palaiseau, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "CPES Sciences des données, société et santé",
+      "shortDescription": "Formation pluridisciplinaire à l’Université Paris-Saclay.",
+      "description": "J’ai intégré le CPES pour y étudier mathématiques, informatique, sciences sociales et santé. J’y ai commencé mes projets de recherche en traitement du langage et en sciences sociales computationnelles.",
+      "tags": [
+        "Formation",
+        "Science des données",
+        "Informatique"
+      ]
+    },
+    "zh-CN": {
+      "title": "CPES 数据科学、社会与健康",
+      "shortDescription": "巴黎萨克雷大学跨学科培养项目。",
+      "description": "我在 CPES 学习数学、计算机科学、社会科学与健康科学，并开始了自然语言处理和计算社会科学方面的研究。",
+      "tags": [
+        "教育",
+        "数据科学",
+        "计算机科学"
+      ]
+    }
   }
 }

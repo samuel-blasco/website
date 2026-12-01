@@ -18,5 +18,25 @@
     "end": "2025-07",
     "category": "experience",
     "location": "Courbevoie, France"
+  },
+  "translations": {
+    "fr": {
+      "title": "Stage en analyse de données chez IZIVIA",
+      "shortDescription": "Requêtes SQL et tableaux de bord.",
+      "description": "J’ai développé des requêtes SQL et des tableaux de bord interactifs et participé à la migration de rapports au sein d’une équipe Scrum.",
+      "tags": [
+        "sql",
+        "Analyse de données"
+      ]
+    },
+    "zh-CN": {
+      "title": "IZIVIA 数据分析实习",
+      "shortDescription": "SQL 查询与仪表板开发。",
+      "description": "我开发了 SQL 查询和交互式仪表板，并在敏捷 Scrum 团队中参与报表迁移。",
+      "tags": [
+        "sql",
+        "数据分析"
+      ]
+    }
   }
 }

@@ -35,5 +35,33 @@
     ],
     "startDate": "2026-06",
     "endDate": "2026-06"
+  },
+  "translations": {
+    "fr": {
+      "title": "Identifier les auteurs de la presse",
+      "shortDescription": "Reconstruire et normaliser les signatures dans de grands corpus de presse.",
+      "description": "Qui écrit l’actualité ? Les signatures mêlent noms de journalistes, agences, services de rédaction, doublons et résidus de mise en forme. Au CREST, j’ai travaillé sur une chaîne de traitement pour les distinguer et conserver l’information utile. Elle associe règles, reconnaissance d’entités nommées, rapprochement approximatif et modèles de langue. L’enjeu est de traiter des centaines de milliers d’articles avec précision et de produire des données fiables pour étudier les médias et la communication politique.",
+      "tags": [
+        "Traitement automatique du langage",
+        "Extraction d’information",
+        "Reconnaissance d’entités nommées",
+        "Sciences sociales computationnelles",
+        "Grands modèles de langue",
+        "Python"
+      ]
+    },
+    "zh-CN": {
+      "title": "新闻作者识别",
+      "shortDescription": "在大规模新闻语料中识别作者并统一署名。",
+      "description": "谁在撰写新闻？署名经常混有记者姓名、通讯社、编辑部、重复记录和格式噪声。我在 CREST 参与设计处理流程，将这些情况区分开来，尽量保留有用信息。系统结合规则、命名实体识别、模糊匹配和大语言模型，力求在处理数十万篇文章时保持精度，为媒体生态与政治传播研究提供可靠数据。",
+      "tags": [
+        "自然语言处理",
+        "信息抽取",
+        "命名实体识别",
+        "计算社会科学",
+        "大语言模型",
+        "Python"
+      ]
+    }
   }
 }
