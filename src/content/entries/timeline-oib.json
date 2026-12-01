@@ -1,0 +1,22 @@
+{
+  "id": "timeline-oib",
+  "slug": "oib",
+  "title": "Baccalauréat International (OIB)",
+  "shortDescription": "Graduated with highest honours and jury congratulations.",
+  "description": "Completed the International Baccalaureate Option (Spanish), developing a strong interest in mathematics, languages and the social sciences.",
+  "tags": [
+    "education",
+    "high-school"
+  ],
+  "related": [
+    "timeline-cpes"
+  ],
+  "featured": true,
+  "details": {
+    "type": "timeline",
+    "start": "2020-09",
+    "end": "2023-07",
+    "category": "education",
+    "location": "Saint-Germain-en-Laye, France"
+  }
+}

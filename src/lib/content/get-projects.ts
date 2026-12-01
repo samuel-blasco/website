@@ -1,10 +1,10 @@
 import { Project } from "@/types/project";
-import { projects } from "@/content/projects";
+import { getKnowledgeObjects } from "./get-knowledge-objects";
 
 export function getProjects(): Project[] {
-  return projects;
+  return getKnowledgeObjects().filter(object => object.type === "project");
 }
 
 export function getFeaturedProjects(): Project[] {
-  return projects.filter((project) => project.featured);
+  return getProjects().filter((project) => project.featured);
 }

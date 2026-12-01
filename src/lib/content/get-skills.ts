@@ -1,10 +1,10 @@
 import { Skill } from "@/types/skill";
-import { skills } from "@/content/skills";
+import { getKnowledgeObjects } from "./get-knowledge-objects";
 
 export function getSkills(): Skill[] {
-  return skills;
+  return getKnowledgeObjects().filter(object => object.type === "skill");
 }
 
 export function getFeaturedSkills(): Skill[] {
-  return skills.filter((skill) => skill.featured);
+  return getSkills().filter((skill) => skill.featured);
 }

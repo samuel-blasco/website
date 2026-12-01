@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { spacing, typography } from "@/styles/design";
 
 import Container from "../layout/Container";
@@ -38,7 +39,7 @@ export default function Timeline({
           <div
             style={{
               position: "absolute",
-              left: "180px",
+              left: "clamp(3.2rem, 14vw, 180px)",
               top: 0,
               bottom: 0,
               width: "1px",
@@ -60,7 +61,7 @@ export default function Timeline({
                     key={event.id}
                     style={{
                       display: "grid",
-                      gridTemplateColumns: "180px 1fr",
+                      gridTemplateColumns: "clamp(3.2rem, 14vw, 180px) minmax(0, 1fr)",
                       gap: spacing.gapLarge,
                     }}
                   >
@@ -115,7 +116,7 @@ export default function Timeline({
                             fontSize: "1.5rem",
                           }}
                         >
-                          {event.title}
+                          <Link href={`/timeline/${event.slug}`}>{event.title}</Link>
                         </h3>
 
                         <p

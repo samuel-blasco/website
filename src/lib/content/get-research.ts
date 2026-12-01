@@ -1,10 +1,10 @@
 import { Research } from "@/types/research";
-import { research } from "@/content/research";
+import { getKnowledgeObjects } from "./get-knowledge-objects";
 
 export function getResearch(): Research[] {
-  return research;
+  return getKnowledgeObjects().filter(object => object.type === "research");
 }
 
 export function getFeaturedResearch(): Research[] {
-  return research.filter((item) => item.featured);
+  return getResearch().filter((item) => item.featured);
 }

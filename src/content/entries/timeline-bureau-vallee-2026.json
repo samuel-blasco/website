@@ -1,0 +1,21 @@
+{
+  "id": "timeline-bureau-vallee-2026",
+  "slug": "bureau-vallee-2026",
+  "title": "Customer Service Assistant",
+  "shortDescription": "Second summer position at Bureau Vallée.",
+  "description": "Returned for a second summer while simultaneously developing Pelops and OpenKnit.",
+  "tags": [
+    "retail"
+  ],
+  "related": [
+    "pelops",
+    "openknit"
+  ],
+  "details": {
+    "type": "timeline",
+    "start": "2026-07",
+    "end": "2026-08",
+    "category": "experience",
+    "location": "Orgeval, France"
+  }
+}

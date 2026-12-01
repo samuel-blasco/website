@@ -3,16 +3,16 @@
 export const spacing = {
   xs: "0.5rem",
   sm: "1rem",
-  md: "2rem",
-  lg: "3rem",
-  xl: "5rem",
+  md: "clamp(1rem, 2vw, 2rem)",
+  lg: "clamp(1.25rem, 3vw, 3rem)",
+  xl: "clamp(1.5rem, 5vw, 5rem)",
 
-  section: "8rem",
-  sectionLarge: "10rem",
+  section: "clamp(3.5rem, 8vw, 8rem)",
+  sectionLarge: "clamp(4rem, 10vw, 10rem)",
 
-  card: "3rem",
-  cardLarge: "5rem",
+  card: "clamp(1.25rem, 3vw, 3rem)",
+  cardLarge: "clamp(1.5rem, 5vw, 5rem)",
 
-  gap: "3rem",
-  gapLarge: "6rem",
+  gap: "clamp(1.25rem, 3vw, 3rem)",
+  gapLarge: "clamp(1.75rem, 6vw, 6rem)",
 } as const;

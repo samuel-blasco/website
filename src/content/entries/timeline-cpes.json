@@ -1,0 +1,27 @@
+{
+  "id": "timeline-cpes",
+  "slug": "cpes",
+  "title": "CPES Data Science, Society and Health",
+  "shortDescription": "Interdisciplinary honours programme at Université Paris-Saclay.",
+  "description": "Joined the CPES programme combining mathematics, computer science, social sciences and health sciences. This programme marked the beginning of my research projects in NLP and computational social science.",
+  "tags": [
+    "education",
+    "data-science",
+    "computer-science"
+  ],
+  "related": [
+    "author-extraction",
+    "political-trust",
+    "pelops",
+    "openknit",
+    "hacktion",
+    "python"
+  ],
+  "featured": true,
+  "details": {
+    "type": "timeline",
+    "start": "2024-09",
+    "category": "education",
+    "location": "Palaiseau, France"
+  }
+}

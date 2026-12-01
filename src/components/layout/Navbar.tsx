@@ -5,6 +5,8 @@ import Link from "next/link";
 import { layout, radius, spacing } from "@/styles/design";
 
 const links = [
+  { label: "Atlas", href: "/atlas" },
+  { label: "Timeline", href: "/timeline" },
   {
     label: "Projects",
     href: "/projects",
@@ -80,7 +82,7 @@ export default function Navbar() {
 
         {/* Navigation */}
         <ul
-          className="md:flex"
+          className="lab-nav-links"
           style={{
             display: "flex",
             alignItems: "center",
@@ -110,7 +112,7 @@ export default function Navbar() {
 
         {/* Contact */}
         <Link
-          href="/contact"
+          href="/#contact"
           className="
             border
             border-neutral-200

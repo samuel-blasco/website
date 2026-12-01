@@ -1,42 +1,30 @@
 import Link from "next/link";
-
-import { KnowledgeObject } from "@/types/knowledge-object";
-
-interface Props {
-  object: KnowledgeObject;
-}
+import { getObjectUrl, getRelated } from "@/lib/content";
+import type { KnowledgeObject } from "@/types";
 
 export default function KnowledgeRelated({
   object,
-}: Props) {
+}: {
+  object: KnowledgeObject;
+}) {
+  const others = getRelated(object);
   return (
-    <section className="mt-32">
-      <h2 className="text-3xl font-bold text-[#111827]">
-        Related Knowledge
-      </h2>
-
-      <div className="mt-8 flex flex-wrap gap-3">
-        {object.related.map((related) => (
-          <Link
-            key={related}
-            href={`/atlas/${related}`}
-            className="
-              rounded-full
-              border
-              border-neutral-200
-              bg-white
-              px-4
-              py-2
-              text-sm
-              transition
-              hover:border-[#0F7EA8]
-              hover:text-[#0F7EA8]
-            "
-          >
-            {related}
-          </Link>
-        ))}
-      </div>
-    </section>
+    <aside className="entry-connections">
+      <Link className="lab-action" href={"/atlas?focus=" + object.id}>
+        Explore in Atlas
+      </Link>
+      {others.length > 0 && (
+        <>
+          <h2>Connected entries</h2>
+          <ul>
+            {others.map((other) => (
+              <li key={other.id}>
+                <Link href={getObjectUrl(other)}>{other.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </aside>
   );
 }

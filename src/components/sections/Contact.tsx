@@ -34,11 +34,9 @@ export default function Contact() {
             justifyContent: "center",
           }}
         >
-          <a href="mailto:samuel.blasco@universite-paris-saclay.fr">
-            <Button>
+          <Button href="mailto:samuel.blasco@universite-paris-saclay.fr">
               Get in touch
             </Button>
-          </a>
         </div>
 
         <p

@@ -1,0 +1,21 @@
+{
+  "id": "timeline-henri-iv",
+  "slug": "henri-iv",
+  "title": "Classe préparatoire ECG",
+  "shortDescription": "Three months in the highly selective preparatory programme.",
+  "description": "Joined the ECG preparatory programme at Lycée Henri-IV before choosing a different academic path that eventually led me to the CPES programme.",
+  "tags": [
+    "education"
+  ],
+  "related": [
+    "timeline-cpes"
+  ],
+  "featured": true,
+  "details": {
+    "type": "timeline",
+    "start": "2023-09",
+    "end": "2023-12",
+    "category": "education",
+    "location": "Paris, France"
+  }
+}

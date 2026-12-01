@@ -1,0 +1,22 @@
+{
+  "id": "timeline-gap-year",
+  "slug": "gap-year",
+  "title": "Gap Year",
+  "shortDescription": "Travelling, professional experience and academic reflection.",
+  "description": "Spent a year travelling, working and refining my academic goals before joining the CPES programme.",
+  "tags": [
+    "travel"
+  ],
+  "related": [
+    "timeline-china-exchange",
+    "timeline-bureau-vallee-2024",
+    "timeline-cpes"
+  ],
+  "featured": true,
+  "details": {
+    "type": "timeline",
+    "start": "2024-01",
+    "end": "2024-08",
+    "category": "experience"
+  }
+}

@@ -15,7 +15,7 @@ export default async function SkillPage({
 }: Props) {
   const { slug } = await params;
 
-  const object = getKnowledgeObject(slug);
+  const object = getKnowledgeObject(slug, "skill");
 
   if (!object || object.type !== "skill") {
     notFound();

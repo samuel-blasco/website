@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { spacing } from "@/styles/design";
 
 import Section from "../layout/Section";
@@ -50,7 +51,7 @@ export default function Curiosity({
                     fontWeight: 600,
                   }}
                 >
-                  {collection.title}
+                  <Link href={`/collections/${collection.slug}`}>{collection.title}</Link>
                 </h3>
 
                 <p

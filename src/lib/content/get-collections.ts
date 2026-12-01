@@ -1,12 +1,12 @@
 import { Collection } from "@/types/collection";
-import { collections } from "@/content/collections";
+import { getKnowledgeObjects } from "./get-knowledge-objects";
 
 export function getCollections(): Collection[] {
-  return collections;
+  return getKnowledgeObjects().filter(object => object.type === "collection");
 }
 
 export function getFeaturedCollections(): Collection[] {
-  return collections.filter(
+  return getCollections().filter(
     (collection) => collection.featured
   );
 }

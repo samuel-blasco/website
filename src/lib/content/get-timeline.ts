@@ -1,6 +1,6 @@
 import { TimelineEvent } from "@/types/timeline";
-import { timeline } from "@/content/timeline";
+import { getKnowledgeObjects } from "./get-knowledge-objects";
 
 export function getTimeline(): TimelineEvent[] {
-  return timeline;
+  return getKnowledgeObjects().filter(object => object.type === "timeline");
 }
