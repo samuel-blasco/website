@@ -1,17 +1,16 @@
-import { readdirSync, readFileSync } from "node:fs";
-import path from "node:path";
 import { cache } from "react";
 import { entrySchema } from "./entry";
 
+import { entryFiles } from "./entry-files";
+
 export const getKnowledgeObjects = cache(() => {
-  const directory = path.join(process.cwd(), "src/content/entries");
   const ids = new Set<string>();
   const routes = new Set<string>();
-  return readdirSync(directory)
-    .filter((name) => name.endsWith(".json"))
+  const names: string[] = entryFiles.keys();
+  return names
     .sort()
     .map((name) => {
-      const data = JSON.parse(readFileSync(path.join(directory, name), "utf8"));
+      const data = entryFiles(name);
       const result = entrySchema.safeParse(data);
       if (!result.success) throw new Error(name + ": " + result.error.message);
       const object = result.data;
