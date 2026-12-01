@@ -1,5 +1,7 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
+import { readerCopy } from "@/lib/language/reader";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useReducedMotion } from "framer-motion";
@@ -29,10 +31,12 @@ export default function Atlas({
   graph,
   lang,
   hero = false,
+  readers,
 }: {
   graph: AtlasGraph;
   lang: Language;
   hero?: boolean;
+  readers?: Record<string, ReactNode>;
 }) {
   const t = copy[lang],
     router = useRouter(),
@@ -398,24 +402,37 @@ export default function Atlas({
             <button onClick={reset}>{t.reset}</button>
             {current && <button onClick={() => navigate(null)}>{t.all}</button>}
           </div>
-          <aside className="space-sheet">
+          <aside
+            className={"space-sheet" + (current && panel ? " reader-open" : "")}
+            aria-label={current?.label ?? t.atlas}
+          >
             <button
               className="sheet-title"
               onClick={() => setPanel(!panel)}
               aria-expanded={panel}
             >
               {current?.label ?? t.atlas}
-              <span>{panel ? "−" : "+"}</span>
+              <span aria-hidden="true">{panel ? "−" : "+"}</span>
             </button>
             {panel && (
-              <div className="sheet-body">
+              <div key={current?.id} className="sheet-body">
                 {current && (
-                  <>
-                    <p>{current.summary}</p>
-                    <Link className="read-entry" href={current.href}>
-                      {t.read} ↗
-                    </Link>
-                  </>
+                  <div className="overlay-page">
+                    <div className="reader-bar">
+                      <small>{t[current.type]}</small>
+                      <Link
+                        className="reader-expand"
+                        href={
+                          current.href +
+                          (three ? "?from=atlas" : "?from=atlas&view=2d")
+                        }
+                      >
+                        {readerCopy[lang].expand} ↗
+                      </Link>
+                    </div>
+                    <p className="reader-summary">{current.summary}</p>
+                    {readers?.[current.id]}
+                  </div>
                 )}
                 <label>
                   {t.find}

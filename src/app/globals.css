@@ -963,3 +963,350 @@ figcaption {
 .hero-hit {
   z-index: 0;
 }
+
+/* The reading surface overlays the map. Only the surface scrolls. */
+.atlas-space .universe {
+  width: 100%;
+  padding-right: min(14rem, 18vw);
+}
+.space-sheet.reader-open {
+  width: min(36rem, 44vw);
+  top: clamp(4.5rem, 11vh, 7rem);
+  bottom: 1.2rem;
+  max-height: none;
+  display: flex;
+  flex-direction: column;
+  background: #fcfcf7;
+  color: #152f36;
+  border-color: #aac3bb;
+  border-radius: 1rem;
+  box-shadow: 0 12px 48px #00131c5c;
+  overflow: hidden;
+  padding: 0.5rem clamp(1.05rem, 2.1vw, 2rem);
+}
+.reader-open .sheet-title {
+  flex: none;
+  font-size: clamp(1.35rem, 2.3vw, 2.2rem);
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #d5dfd9;
+}
+.reader-open .sheet-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding: 1rem 0.35rem 1rem 0;
+}
+.reader-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+.reader-expand,
+.return-atlas,
+.card-node {
+  color: #145c63;
+  text-underline-offset: 0.18em;
+}
+.overlay-page article {
+  line-height: 1.7;
+}
+.overlay-page article p,
+.overlay-page article section,
+.overlay-page figure,
+.overlay-page blockquote {
+  margin: 1rem 0;
+  white-space: pre-line;
+}
+.overlay-page img {
+  height: auto;
+}
+.overlay-page h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+.reader-summary {
+  font:
+    1.22rem/1.45 Georgia,
+    serif;
+  margin: 1rem 0;
+}
+.reader-open .sheet-body label,
+.reader-open .sheet-body small {
+  color: #466364;
+}
+.reader-open .sheet-body li {
+  border-color: #d6e1d9;
+}
+.overlay-page {
+  border-bottom: 1px solid #cbd9d1;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+.overlay-page .entry-meta {
+  line-height: 1.5;
+}
+.return-atlas {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.paper-index {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: #f8f9f4;
+  color: #142d32;
+}
+.paper-index .lab-background {
+  position: sticky;
+  top: 0;
+  display: block;
+  height: 100svh;
+  margin-bottom: -100svh;
+  width: 100%;
+  z-index: -1;
+  opacity: 0.095;
+  pointer-events: none;
+}
+.paper-index .lab-pulse {
+  display: none;
+}
+.catalog-inner {
+  max-width: 81rem;
+  margin: auto;
+  padding: clamp(2rem, 5vw, 5rem) clamp(1.15rem, 5vw, 5rem);
+}
+.catalog-heading,
+.catalog-controls,
+.reader-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.catalog-heading h2 {
+  font:
+    clamp(3.2rem, 7vw, 6rem)/1.08 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+}
+.help-trigger {
+  border: 1px solid #9aafab;
+  border-radius: 50%;
+  height: 44px;
+  width: 44px;
+  font:
+    1.3rem Georgia,
+    serif;
+  background: #fffdf6;
+}
+.help-card {
+  position: fixed;
+  inset: auto 1rem 1rem auto;
+  width: min(24rem, calc(100% - 2rem));
+  padding: 1.5rem;
+  background: #15363c;
+  color: #f5fbf7;
+  border-radius: 1rem;
+  box-shadow: 0 14px 60px #08292933;
+}
+.help-card h3 {
+  font:
+    1.5rem Georgia,
+    serif;
+}
+.help-card p {
+  line-height: 1.6;
+  margin: 1rem 0;
+}
+.help-card button {
+  min-height: 44px;
+  text-decoration: underline;
+}
+.catalog-controls {
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.4rem 0;
+  border-block: 1px solid #b9cbc3;
+  margin: 1.5rem 0;
+}
+.catalog-controls label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.catalog-controls input {
+  display: block;
+  width: min(100%, 20rem);
+  background: #fffef9;
+  border: 1px solid #9eb4ad;
+  border-radius: 0.5rem;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  margin: 0.25rem 0;
+}
+.catalog-controls nav,
+.directory-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+}
+.catalog-controls nav a {
+  padding: 0.45rem 0;
+  color: #315b5e;
+}
+.catalog-section {
+  padding: 1.5rem 0 2.2rem;
+  scroll-margin-top: 1rem;
+}
+.catalog-section > h3 {
+  font:
+    clamp(1.8rem, 3vw, 3rem)/1.15 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+  margin-bottom: 1.1rem;
+}
+.index-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 0.9rem;
+}
+.index-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+  border: 1px solid #c2d3ca;
+  border-radius: 0.85rem;
+  background: #fffff9ed;
+  padding: clamp(1.2rem, 2vw, 2rem);
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+.index-card:hover,
+.index-card:focus-within {
+  transform: translateY(-3px);
+  border-color: #688e85;
+}
+.index-card h4 {
+  font-size: 1.27rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+.index-card h4 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.index-card p {
+  color: #425b5c;
+  line-height: 1.55;
+}
+.card-node {
+  position: relative;
+  margin-top: auto;
+  padding-top: 0.7rem;
+  font-size: 0.88rem;
+}
+.group-project .index-card:first-child {
+  background: #193e42;
+  color: #f6faf3;
+}
+.group-project .index-card:first-child :is(p, .card-node) {
+  color: #c6e5d7;
+}
+.cv-year {
+  display: grid;
+  grid-template-columns: minmax(5rem, 16%) 1fr;
+  gap: clamp(0.65rem, 3vw, 3rem);
+}
+.cv-year h4 {
+  font:
+    clamp(1.6rem, 4vw, 3.8rem)/1 Georgia,
+    serif;
+  letter-spacing: -0.06em;
+  color: #487376;
+  padding-top: 1rem;
+}
+.cv-year ol {
+  border-left: 1px solid #8aaca3;
+  padding-left: clamp(1.1rem, 3vw, 2.6rem);
+}
+.cv-year li {
+  position: relative;
+  background: #fffff9ed;
+  border: 1px solid #cfddd4;
+  border-radius: 0.8rem;
+  padding: 1rem 1.2rem;
+  margin: 0.2rem 0 1rem;
+  line-height: 1.5;
+}
+.cv-year li::before {
+  content: "";
+  position: absolute;
+  width: 0.65rem;
+  height: 0.65rem;
+  top: 1.3rem;
+  left: calc(-1 * clamp(1.1rem, 3vw, 2.6rem) - 0.4rem);
+  background: #497b72;
+  border: 2px solid #f8f9f4;
+  border-radius: 50%;
+}
+.cv-year a {
+  display: block;
+  font-weight: 650;
+  font-size: 1.13rem;
+  margin: 0.25rem 0;
+}
+.cv-period,
+.cv-year small {
+  color: #526d68;
+  font-size: 0.85rem;
+}
+.cv-year small {
+  display: block;
+  margin-top: 0.4rem;
+}
+@media (max-width: 720px) {
+  .atlas-space .universe {
+    padding: 0;
+  }
+  .atlas-space:has(.reader-open) .universe {
+    height: 44%;
+    top: 7%;
+  }
+  .space-sheet.reader-open {
+    top: auto;
+    bottom: 0.4rem;
+    left: 0.5rem;
+    right: 0.5rem;
+    width: auto;
+    max-height: 47%;
+    padding: 0.3rem 1rem;
+  }
+  .reader-open .sheet-title {
+    padding: 0.4rem 0;
+  }
+  .atlas-space:has(.reader-open) .orbit-hint {
+    display: none;
+  }
+  .cv-year {
+    grid-template-columns: 3.3rem 1fr;
+  }
+  .index-card {
+    gap: 0.5rem;
+  }
+  .catalog-controls nav {
+    gap: 0.25rem 0.8rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .index-card {
+    transition: none;
+  }
+  .index-card:hover,
+  .index-card:focus-within {
+    transform: none;
+  }
+}
